@@ -1,3 +1,9 @@
+## 6.75.0 (December 4, 2026)
+
+NOTES:
+
+* pin: hashicorp/aws 6.75.0 ([#66](https://github.com/compliancetf/terraform-provider-aws/pull/66))
+
 ## 6.74.0 (November 24, 2026)
 
 NOTES:
