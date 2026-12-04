@@ -1,100 +1,100 @@
 {
   "format": "compliancetf.upstream-pins/v1",
   "upstream": "registry.terraform.io/hashicorp/aws",
-  "version": "6.74.0",
+  "version": "6.75.0",
   "protocol": 5,
   "signing_key_fingerprint": "C874011F0AB405110D02105534365D9472D7468F",
-  "sha256sums_sha256": "4188fb6e864e1ccc69f6669cff33f261f385cef5b295a5574aac1e77d119c3af",
+  "sha256sums_sha256": "dcee8b096393d4b3ac78ec54e69044dd06d3dd54326a8236a713161e0f59c10f",
   "platforms": {
     "darwin_amd64": {
-      "zip": "terraform-provider-aws_6.74.0_darwin_amd64.zip",
-      "zip_sha256": "54adb2bb17ac83894464f534662277f8e3a8fd48580ef91ae163fef24f3aae61",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "2fb6d3d5e61c79b56bc31c83ae636c813a273be8268a843271fbe4a05093f156"
+      "zip": "terraform-provider-aws_6.75.0_darwin_amd64.zip",
+      "zip_sha256": "116da9e475b3ea531f3bece1554acd8cd0ef3818df67101306be80873d835d7e",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "0291cb16c871334eaa5a99cbe44d3bbb5ca0a64820e25ae7f06379b85777baef"
     },
     "darwin_arm64": {
-      "zip": "terraform-provider-aws_6.74.0_darwin_arm64.zip",
-      "zip_sha256": "9e58ab011c415054a5db9dbdc7b0a92a1761237f004307aaff840f6a814864c5",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "eea2fee571c147118beefafe8807c0302c71afbc5a9f35196b5aed3fd258227e"
+      "zip": "terraform-provider-aws_6.75.0_darwin_arm64.zip",
+      "zip_sha256": "293b633822e6340a9b2678d9961f403cd3600351632c9fe6f39d19bc81fc38a2",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "6f028d811aa45f8d083ddb48b153d54dd109d90fb56bc697e9388d3d8130cacc"
     },
     "freebsd_386": {
-      "zip": "terraform-provider-aws_6.74.0_freebsd_386.zip",
-      "zip_sha256": "bfe27226aee65ce297c290ff9baf1dcb0fff5d41a28a5dcdd6f4a63b8404ac7e",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "76ed0722f9a03d5e0fe971b228e291f322849cd127150543a1e686ef1d5b5127"
+      "zip": "terraform-provider-aws_6.75.0_freebsd_386.zip",
+      "zip_sha256": "cadfef0807b9c6aa9705ce3c1a6a9bd1e65ec914b6fca0caab2e9d938ce85378",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "143b90a5eeef07a25f9e9622b6ed1bdfcbaf79a2f2f8e44d42b475f7c3b5f725"
     },
     "freebsd_amd64": {
-      "zip": "terraform-provider-aws_6.74.0_freebsd_amd64.zip",
-      "zip_sha256": "3ebc9ff8f1c5cea279869b842ae13cbe080d6366cfc2c16b87770f2be0819bc9",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "ae91369670f0b6b8d3ba3bcbf4123d3d9fd584fc6388b0e32fbc4cfe5692a149"
+      "zip": "terraform-provider-aws_6.75.0_freebsd_amd64.zip",
+      "zip_sha256": "fc6a2e8046c8a9abdd215f34be3cb6269d9d6d0996d9783fd6b9ac185303a96b",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "3e2c10c59d0f5e7fd9d577066a07a5d1c168a4958f8e259fb970ed9ca36b69f7"
     },
     "freebsd_arm": {
-      "zip": "terraform-provider-aws_6.74.0_freebsd_arm.zip",
-      "zip_sha256": "f178adb7610193afe4aaba76ec058a0a72b04b0ccc9b1a7a420e69f7bc6a19aa",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "18b74421fca98b82ac47c2b9e29e78ba3caab1ea167c610ed79b94ed82b005f6"
+      "zip": "terraform-provider-aws_6.75.0_freebsd_arm.zip",
+      "zip_sha256": "2f54b992518910b8962500bcd4196b6a9f256783d91d195502ce70b9ae6ced0f",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "461655523f73adf1e1a27c5e41c6cb544972044fd6cb476c53489e857c6dbf0f"
     },
     "linux_386": {
-      "zip": "terraform-provider-aws_6.74.0_linux_386.zip",
-      "zip_sha256": "0195ddb9287fe55c791d473cb8f9d4a14652d3f355790ad8ad52d76636b21b3d",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "63c6c81cb7014af767d49c33ebdf0e90ca110b06039a10114f375e1c281b2063"
+      "zip": "terraform-provider-aws_6.75.0_linux_386.zip",
+      "zip_sha256": "8e221634ea257cef779d7d940f53dc1b28f48f1c9acda50e3e239221be4c723c",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "3213e491e1cbccd80eda08bb29d78911b8bf3609728f22772ff77412f0ae792f"
     },
     "linux_amd64": {
-      "zip": "terraform-provider-aws_6.74.0_linux_amd64.zip",
-      "zip_sha256": "2ede1946c7da024987f949000b07c274f81b387f994ab694f788721f338dd345",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "61f7c36911b0deb184384413a86dbc80ad610689bb2a98ebb0771bf6a65c42dd"
+      "zip": "terraform-provider-aws_6.75.0_linux_amd64.zip",
+      "zip_sha256": "6b59582cebdf72fbd59bb5d857c2e6c9e1621d3e6aac0ebd74ec86616de80c6a",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "743d18c03719979d287444fe13867658d909f9d02c615a4571d06eb9f88cf5ec"
     },
     "linux_arm": {
-      "zip": "terraform-provider-aws_6.74.0_linux_arm.zip",
-      "zip_sha256": "07c300df46cbca514b1c77874cf1cd4c80ca661815c02b329dfd68e75d51db27",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "6f2138c998e2a5f651abf817de30b960cf294c983c2b8be70f8fc49101f370de"
+      "zip": "terraform-provider-aws_6.75.0_linux_arm.zip",
+      "zip_sha256": "1225d42b18586a681f8d87f0c2e5ec20c3af2c2baf6be0460ad8a01dab333563",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "66e2bbc176e6de7668e41b163865b4c8d13f20023faad4703d83f497ec19d2a3"
     },
     "linux_arm64": {
-      "zip": "terraform-provider-aws_6.74.0_linux_arm64.zip",
-      "zip_sha256": "03b01f71035a843b1e7c9b487be345a9b13cf2bd48d859ba0eb33690158b6ad5",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "4068bb20a5df753c33c8ae0d2d19f9a6896217755f14b88035b440ca236b79f2"
+      "zip": "terraform-provider-aws_6.75.0_linux_arm64.zip",
+      "zip_sha256": "928abd221fddebbe04b4a0f7ac65649b67cd56c4a4a49f941aa79103612f53a1",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "b2c96227358f9bc5a931ae03c73c0ccf0dc1ec4fcdbf292bcf6e958869f0b993"
     },
     "linux_s390x": {
-      "zip": "terraform-provider-aws_6.74.0_linux_s390x.zip",
-      "zip_sha256": "20f6f985d5079a0609b48c56470c93b60f9123664d1a97529e23f44835000186",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "551e6d6f9c9e02a9d30d65db38235258d42e3ce33672a32a92b7bd73c31ad031"
+      "zip": "terraform-provider-aws_6.75.0_linux_s390x.zip",
+      "zip_sha256": "7100089740b0a539a15965ebc8d842015f8b0f6de07ed189c4ca3b072e2704c7",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "e9fd197b87d9f0bef589d3f9673b1aed0bf77e3f60dd81ca39e9ce5510cda131"
     },
     "openbsd_386": {
-      "zip": "terraform-provider-aws_6.74.0_openbsd_386.zip",
-      "zip_sha256": "60a43dc21cee60a345e5e5b96548c0dfe96412c48f98e881626ad93ba13355be",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "9327d630ef79ebad3e288194ce60d0497b958ee6143b02b89618191d45398825"
+      "zip": "terraform-provider-aws_6.75.0_openbsd_386.zip",
+      "zip_sha256": "23fccde16dbcb673c73e71cae690772e81b7a34ec89a2e427366538ec6393ccf",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "ea1d5cb71b8d75dd9e8a652b603fffe6479269aa12d0ed02020f9d280dabd3c4"
     },
     "openbsd_amd64": {
-      "zip": "terraform-provider-aws_6.74.0_openbsd_amd64.zip",
-      "zip_sha256": "2b273ebf95109a57a4fa07da7f4c1dba745d11cab1fcbf8c75167350f02865c6",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "0ba2987fe4ea0617d2f385ee5a8fc76b3edfeadad37c9c5a065683b8d75b6625"
+      "zip": "terraform-provider-aws_6.75.0_openbsd_amd64.zip",
+      "zip_sha256": "197b01e9da2f81f324edbd646af4dbeae870979922c5c17cd3fc97df49874992",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "d1ea64bbb7a32876409dbea03bcfbcee1881b0ec647b1a345fa7b1717f6a3582"
     },
     "openbsd_arm": {
-      "zip": "terraform-provider-aws_6.74.0_openbsd_arm.zip",
-      "zip_sha256": "42d9fab178882caee2a2e17845c4a77220fd0a6e71abb592a160eb29d3b05da4",
-      "binary": "terraform-provider-aws_v6.74.0_x5",
-      "binary_sha256": "b3e7250bef7c822ac30b4a5e687860b2dff12c5a352ccb2408e10b00c6fbca64"
+      "zip": "terraform-provider-aws_6.75.0_openbsd_arm.zip",
+      "zip_sha256": "7d7ba6023139038127d26b8d3b89073875680574f27c1d7fac8420d2fc852838",
+      "binary": "terraform-provider-aws_v6.75.0_x5",
+      "binary_sha256": "333968890b2ce7d5efa751fb2a2aa4fe83dcc89700c559116676e740d9b4e433"
     },
     "windows_386": {
-      "zip": "terraform-provider-aws_6.74.0_windows_386.zip",
-      "zip_sha256": "4a7a88e2f77b2c762fc197099c9bbd1982b73cd2d3f4bcbd3f433369ab696654",
-      "binary": "terraform-provider-aws_v6.74.0_x5.exe",
-      "binary_sha256": "7529aaa3c582ff584bc5b63b2851b12e4e2e0a22abeadbf307638b5277e99283"
+      "zip": "terraform-provider-aws_6.75.0_windows_386.zip",
+      "zip_sha256": "482a3f31e881b31b4190b767a21b06e8293c8fe2708b282fff85cf2f33e14d50",
+      "binary": "terraform-provider-aws_v6.75.0_x5.exe",
+      "binary_sha256": "5288b78840841f00b4ac8fad2d958eb19cf17d9793a98340444a77fce31fc6d3"
     },
     "windows_amd64": {
-      "zip": "terraform-provider-aws_6.74.0_windows_amd64.zip",
-      "zip_sha256": "97b47a55644fc2ca4f53d0e277f6d8d3a3bb7279734185740580aba7de28ff29",
-      "binary": "terraform-provider-aws_v6.74.0_x5.exe",
-      "binary_sha256": "7732773fbd431748858c49e041053d24d8fe62dc5b6734624b134171d4806629"
+      "zip": "terraform-provider-aws_6.75.0_windows_amd64.zip",
+      "zip_sha256": "750df1446e107e98e55800122664e3a717f6201acd37412dc1277d5740c14e3b",
+      "binary": "terraform-provider-aws_v6.75.0_x5.exe",
+      "binary_sha256": "d7ae0e7ae2da63791180875f00f8a39638a0298d0660771aed1ed8ff7dfcc2ec"
     }
   }
 }
